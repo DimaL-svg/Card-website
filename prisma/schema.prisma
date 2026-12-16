@@ -1,0 +1,33 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Project {
+  id           Int      @id @default(autoincrement())
+  title        String
+  description  String
+  tags         String[]
+  previewImage String?
+  githubUrl    String?
+  demoUrl      String?
+  createdAt    DateTime @default(now())
+  isVisible    Boolean @default(true)
+} 
+model User {
+  id        Int         @id @default(autoincrement())
+  name      String
+  email     String   @unique
+  password  String
+  createdAt DateTime @default(now())
+}
+model feedback {
+id            Int      @id @default(autoincrement())
+name          String
+email         String   
+message       String
+}

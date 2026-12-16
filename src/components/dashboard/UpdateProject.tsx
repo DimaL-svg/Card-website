@@ -202,19 +202,12 @@ export default function UpdateProject({ projects }: Prop) {
 
                         <div className="space-y-2">
                             <UploadButton
-                                signatureEndpoint="/api/sign-cloudinary-params"
-                                onSuccess={(result) => {
-                                    if (
-                                        !result.info ||
-                                        typeof result.info === 'string'
-                                    )
-                                        return
+                            signatureEndpoint="/api/sign-cloudinary-params"
+                            onSuccess={(result) => {
+                            const image = (result.info as { secure_url?: string })?.secure_url
+                            if (image) setForm((prev) => ({ ...prev, image }))
+                            }}
 
-                                    setForm((prev) => ({
-                                        ...prev,
-                                        image: result.info.secure_url
-                                    }))
-                                }}
                             />
                             <p className="text-xs text-zinc-500">
                                 Recommended aspect ratio 16:9.

@@ -157,15 +157,7 @@ export default function ProjectsPage({ projects }: Props) {
                     <tbody className="divide-y divide-zinc-800">
                         {filteredProjects.length > 0 ? (
                             filteredProjects.map((project) => {
-                                const tagList = Array.isArray(project.tags)
-                                    ? project.tags
-                                    : typeof project.tags === 'string'
-                                      ? project.tags
-                                            .split(',')
-                                            .map((t) => t.trim())
-                                            .filter(Boolean)
-                                      : []
-
+                        const tagList = Array.isArray(project.tags) ? project.tags : []
                                 return (
                                     <tr
                                         key={project.id}

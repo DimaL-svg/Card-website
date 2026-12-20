@@ -37,11 +37,11 @@ export const Projects: React.FC = async () => {
                   ))}
                 </div>
                 <div className="project-links">
-                  <a href="#github" className="proj-link">
+                  <a href={proj.githubUrl || '#'} className="proj-link">
                     <Image src={githubIcon} alt="GitHub" width="24" height="24" />
                     GitHub
                   </a>
-                  <a href="#demo" className="proj-link live">
+                  <a href={proj.demoUrl || '#'} className="proj-link live">
                     <span className="icon-live">↗</span> Live demo
                   </a>
                 </div>

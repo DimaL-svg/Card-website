@@ -18,6 +18,7 @@ export async function POST(request: Request) {
       data: {
         title: title,
         description: description,
+        tags: tags || [],
         previewImage: image || null,
         githubUrl: githubUrl || null,
         demoUrl: demoUrl || null,

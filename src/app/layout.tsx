@@ -15,6 +15,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Business Card Website",
   description: "Welcome to your business card website.",
+  icons: {
+    icon: "/icon.ico", 
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

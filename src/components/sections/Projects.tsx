@@ -28,7 +28,7 @@ export const Projects: React.FC = async () => {
                 <Image src={proj.previewImage ?? 'https://via.placeholder.com/600x400'} alt={proj.title} width={600} height={400} />
               </div>
               <div className="project-details">
-                <span className="project-num">{proj.id}</span>
+                <span className="project-num">{idx + 1}</span>
                 <h3 className="project-heading">{proj.title}</h3>
                 <p className="project-desc">{proj.description}</p>
                 <div className="project-tech-tags">

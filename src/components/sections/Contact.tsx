@@ -161,7 +161,7 @@ const handleSubmit = async (e: React.FormEvent) => {
             </a>
 
             <a
-              href="https://t.me/DLU_678"
+              href="https://t.me/DLU_596"
               className="social-card"
               target="_blank"
               rel="noreferrer"
@@ -171,7 +171,7 @@ const handleSubmit = async (e: React.FormEvent) => {
               </span>
               <div>
                 <span className="social-platform">TELEGRAM</span>
-                <span className="social-handle">@DLU_678</span>
+                <span className="social-handle">@DLU_596</span>
               </div>
               <span className="social-arrow">↗</span>
             </a>
